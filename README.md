@@ -12,6 +12,10 @@ This is an interactive **prototype with generated sample data**. It does not con
 
 A production integration will need a Shopify app configuration, OAuth/session handling, the least-privilege read scopes required for orders and products, and server-side API requests. Never put Shopify access tokens or client secrets in browser code or commit them to this repository.
 
+## Contributing
+
+This project is released under the [MIT License](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose changes. Please report issues using sample data only; never share real store or customer information.
+
 ## Files
 
 - `index.html` — dashboard structure

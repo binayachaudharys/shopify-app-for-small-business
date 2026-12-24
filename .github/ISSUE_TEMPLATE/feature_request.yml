@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a useful improvement for small Shopify merchants.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What merchant problem would this solve?
+      description: Describe the workflow or decision that is difficult today.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like to happen?
+      description: Describe the behavior you want, not just an implementation.
+    validations:
+      required: true
+  - type: dropdown
+    id: data
+    attributes:
+      label: Does this require real Shopify store data?
+      options:
+        - Yes
+        - No
+        - Not sure
+    validations:
+      required: true
